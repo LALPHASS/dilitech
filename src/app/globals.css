@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-primary: #02a3da;
+  --brand-white: #ffffff;
+  --brand-black: #000000;
+  --section-padding: 80px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+}
+
+/* Dark mode defaults */
+.dark body {
+  color: var(--brand-white);
+  background: var(--brand-black);
+}
+
+/* Light mode */
+body {
+  color: var(--brand-black);
+  background: var(--brand-white);
+}
+
+@layer base {
+  section {
+    @apply px-4 md:px-8 lg:px-16;
+    padding-top: var(--section-padding);
+    padding-bottom: var(--section-padding);
+  }
+}
